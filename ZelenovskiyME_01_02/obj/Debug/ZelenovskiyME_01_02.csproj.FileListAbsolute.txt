@@ -1,0 +1,11 @@
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.csproj.AssemblyReference.cache
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.Form1.resources
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.Properties.Resources.resources
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.csproj.GenerateResource.cache
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.csproj.CoreCompileInputs.cache
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\bin\Debug\ZelenovskiyME_01_02.exe.config
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\bin\Debug\ZelenovskiyME_01_02.exe
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\bin\Debug\ZelenovskiyME_01_02.pdb
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.exe
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.pdb
+C:\Users\zelen\OneDrive\Рабочий стол\Демо экзамен\ZelenovskiyME_01_02\ZelenovskiyME_01_02\obj\Debug\ZelenovskiyME_01_02.exe.config
